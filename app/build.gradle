@@ -1,4 +1,4 @@
 plugins { id 'com.android.application' version '8.7.3' }
 android { namespace 'uz.moliya.app'; compileSdk 35
- defaultConfig { applicationId 'uz.moliya.app'; minSdk 23; targetSdk 34; versionCode 3; versionName '4.1' }
+ defaultConfig { applicationId 'uz.moliya.app'; minSdk 23; targetSdk 34; versionCode 5; versionName '4.3' }
 }
